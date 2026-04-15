@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title></title>
+    <title>Галерія</title>
+    <link rel="stylesheet" href="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/style.css">
 </head>
 <body>
     <nav>
-        <a href="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/index.html">Головна</a>
-        <a href="gallery.html">Галерія</a>
-        <a href="contact.html">Контакти</a>
+        <a class="nav-button" href="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/index.html">Головна</a>
+        <a class="nav-button" href="gallery.html">Галерія</a>
+        <a class="nav-button" href="contact.html">Контакти</a>
     </nav>
     <h1>Фото котиків</h1>
     <img src="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/photo/british-shorthair-cat-look-camera_181624-47707.avif" alt="Перший котик"  width="300" height="200">
@@ -17,35 +18,39 @@
     <img src="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/photo/images.jpeg" alt="Пʼятий котик"  width="300" height="200">
     <img src="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/photo/vertical-british-shorthair-cat-with-brown-eyes_181624-52749.avif" alt="Шостий котик"  width="300" height="200">
     <br> 
-    <video width="320" height="240" controls>
-        <source src="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/photo/3092-166221773_small.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
+    <div class="video-cat">
+        <video width="320" height="240" controls>
+            <source src="/Users/arsenii/Homework 21.1/Homework-21.1-Paliiuk-Arsenii/photo/3092-166221773_small.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
     <br>
-    <label>
-	<input type="radio" value="choice" name="color cat"> 
-	Чорний кіт
-    </label>
-    <label>
-	<input type="radio" value="choice" name="color cat"> 
-	Білий кіт
-    </label>
-    <label>
-	<input type="radio" value="choice" name="color cat"> 
-	Рудий кіт
-    </label>
-    <br>
-    <label for="cat">Обери звідки забереш свого домашнього улюбленця</label>
+    <div class="info-about">
+        <label class="choice-color-cat">
+            <input type="radio" value="choice" name="color cat"> 
+            Чорний кіт
+        </label>
+        <label class="choice-color-cat">
+            <input type="radio" value="choice" name="color cat"> 
+            Білий кіт
+        </label>
+        <label class="choice-color-cat">
+            <input type="radio" value="choice" name="color cat"> 
+            Рудий кіт
+        </label>
+        <br>
+        <label for="cat">Обери звідки забереш свого домашнього улюбленця</label>
 
-    <select id="cat" name="cat-place">
-    	<option value="kyiv">Kyiv</option>
-    	<option value="kharkiv">Kharkiv</option>
-    	<option value="odesa">Odesa</option>
-    	<option value="Lviv">Lviv</option>
-    </select>
-    <br>
-        <textarea name="message" rows="10" cols="30">
-	    Ваші побажання до нас
-        </textarea>
+        <select id="cat" name="cat-place">
+            <option value="kyiv">Kyiv</option>
+            <option value="kharkiv">Kharkiv</option>
+            <option value="odesa">Odesa</option>
+            <option value="Lviv">Lviv</option>
+        </select>
+        <br>
+            <textarea class="textarea-gall" name="message" rows="10" cols="30">
+            Ваші побажання до нас
+            </textarea>
+    </div>
 </body>
 </html>
